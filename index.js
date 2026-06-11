@@ -7,7 +7,7 @@ puppeteer.use(StealthPlugin());
 // ==========================================
 const PIPEFY_API_URL = "https://api.pipefy.com/graphql";
 const PIPEFY_TOKEN =
-  "eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJQaXBlZnkiLCJpYXQiOjE3Nzk4MDQ5MzMsImp0aSI6IjhhYjFhYTJhLTMyNmUtNGI5OS1iMWE0LTlmMjRmOTc1NWExNSIsInN1YiI6MzA3MTY2OTgzLCJ1c2VyIjp7ImlkIjozMDcxNjY5ODMsImVtYWlsIjoibG1hY2hhZG9Ac2lzdGVtYXNsaWZlLmNvbS5iciJ9LCJ1c2VyX3R5cGUiOiJhdXRoZW50aWNhdGVkIn0.HyruEKXrYmXD7zUfLpCPBsWzU_YwxoAle5YL7v5DKnRaoq8DVpx0cqVBvhusG-2ZEZLfWmdWUDthIyEbRLm9kw"; // ⚠️ Coloque seu token
+  ""; 
 const TABLE_LICITACOES_ID = "307167726";
 const TABLE_ORGAOS_ID = "307169398";
 
@@ -109,7 +109,7 @@ async function fetchLicitacoesRJ() {
 
         // Buscar por palavras-chave diretas no objeto da licitação
         const objetoDaCompra = (edital.objetoCompra || "").toLowerCase();
-        const tituloDaCompra = (edital.siorgResumido || "").toLowerCase(); // Algumas vem com título resumido
+        const tituloDaCompra = (edital.siorgResumido || "").toLowerCase(); 
 
         const isServico =
           objetoDaCompra.includes("serviço") ||
