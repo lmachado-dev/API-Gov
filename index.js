@@ -1,3 +1,4 @@
+require('dotenv').config();
 const puppeteer = require("puppeteer-extra");
 const StealthPlugin = require("puppeteer-extra-plugin-stealth");
 puppeteer.use(StealthPlugin());
@@ -6,8 +7,8 @@ puppeteer.use(StealthPlugin());
 // CONFIGURAÇÕES GERAIS
 // ==========================================
 const PIPEFY_API_URL = "https://api.pipefy.com/graphql";
-const PIPEFY_TOKEN = "";
-const TABLE_ORGAOS_ID = "307169398"; // Mantido: Tabela de Órgãos (Database)
+const PIPEFY_TOKEN = process.env.PIPEFY_TOKEN;
+const TABLE_ORGAOS_ID = "307169398"; 
 const PIPE_ID = "307207998"; // 
 
 // Códigos das Modalidades (6 = Pregão Eletrônico, 8 = Dispensa)
