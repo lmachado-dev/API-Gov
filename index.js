@@ -6,9 +6,9 @@ puppeteer.use(StealthPlugin());
 // CONFIGURAÇÕES GERAIS
 // ==========================================
 const PIPEFY_API_URL = "https://api.pipefy.com/graphql";
-const PIPEFY_TOKEN = "eyJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJQaXBlZnkiLCJpYXQiOjE3Nzk4MDQ5MzMsImp0aSI6IjhhYjFhYTJhLTMyNmUtNGI5OS1iMWE0LTlmMjRmOTc1NWExNSIsInN1YiI6MzA3MTY2OTgzLCJ1c2VyIjp7ImlkIjozMDcxNjY5ODMsImVtYWlsIjoibG1hY2hhZG9Ac2lzdGVtYXNsaWZlLmNvbS5iciJ9LCJ1c2VyX3R5cGUiOiJhdXRoZW50aWNhdGVkIn0.HyruEKXrYmXD7zUfLpCPBsWzU_YwxoAle5YL7v5DKnRaoq8DVpx0cqVBvhusG-2ZEZLfWmdWUDthIyEbRLm9kw"; // ⚠️ COLOQUE SEU TOKEN AQUI
+const PIPEFY_TOKEN = "";
 const TABLE_ORGAOS_ID = "307169398"; // Mantido: Tabela de Órgãos (Database)
-const PIPE_ID = "307207998"; // 🟢 NOVO: ID do seu Funil de Licitações (Pipe)
+const PIPE_ID = "307207998"; // 
 
 // Códigos das Modalidades (6 = Pregão Eletrônico, 8 = Dispensa)
 const MODALIDADES_ALVO = [6];
